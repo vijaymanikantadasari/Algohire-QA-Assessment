@@ -2,7 +2,7 @@
 
 **Candidate:** Dasari Vijay Manikanta  
 **Submission Date:** December 5, 2026  
-**Walkthrough Video (≤ 3 min):** [Paste Your Public Google Drive / Loom Link Here]
+**Walkthrough Video (≤ 3 min):** https://drive.google.com/file/d/1CNT1RWRquYR1zPZDLhyotzaGGaXoluGA/view?usp=sharing
 
 ---
 
